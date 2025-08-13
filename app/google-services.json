@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "896525438006",
+    "project_id": "dailyactivity-df610",
+    "storage_bucket": "dailyactivity-df610.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896525438006:android:c74efaf39aebea26ad5c97",
+        "android_client_info": {
+          "package_name": "com.example.finalapp2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896525438006-5oceufekl6mq7kpbhp15ie39jvquj3sp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.finalapp2",
+            "certificate_hash": "dafe55db80e10c951bfad6803759c936865f8a86"
+          }
+        },
+        {
+          "client_id": "896525438006-em11q3bb2f444qlmeoo5amtr2t3ceoep.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjEtKVg54Q3DmwVJRgbfHlArrnTSmvDjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896525438006-em11q3bb2f444qlmeoo5amtr2t3ceoep.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FINALAPP2</string>
+
+    <!-- 👇 Add this line exactly with your actual client ID -->
+    <string name="default_web_client_id">896525438006-em11q3bb2f444qlmeoo5amtr2t3ceoep.apps.googleusercontent.com</string>
+
+</resources>
